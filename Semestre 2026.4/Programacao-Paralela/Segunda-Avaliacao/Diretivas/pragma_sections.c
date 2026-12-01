@@ -6,7 +6,7 @@ int main(){
   // cada bloco section é atribuído a uma thread. Possui barreira implícita no ence-
   // rramento. //
 
-  #pragma omp parallel sections num_threads(2)
+  #pragma omp parallel sections num_threads(2)   
   {
     #pragma omp section
     {
