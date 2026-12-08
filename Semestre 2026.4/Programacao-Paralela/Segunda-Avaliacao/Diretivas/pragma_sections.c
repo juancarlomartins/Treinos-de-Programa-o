@@ -8,7 +8,7 @@ int main(){
 
   #pragma omp parallel sections num_threads(2)   
   {
-    #pragma omp section
+    #pragma omp section   
     {
       int id = omp_get_thread_num();    
       printf("Secao 1 [Calculo A] executada pela thread %d\n", id);     
