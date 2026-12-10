@@ -14,7 +14,7 @@ int main(){
       printf("Secao 1 [Calculo A] executada pela thread %d\n", id);     
     }
 
-    #pragma omp section
+    #pragma omp section    
     {
       int id = omp_get_thread_num();    
       printf("Secao 2 [Calculo B] executada pela thread %d\n", id);    
