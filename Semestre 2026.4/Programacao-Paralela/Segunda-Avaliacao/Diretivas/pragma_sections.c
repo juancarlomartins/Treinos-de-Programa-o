@@ -2,7 +2,7 @@
 #include <omp.h>
 
 int main(){
-  // Esse pragma divide o código independentes entre threads distintas (modelo MIND)
+  // Esse pragma divide o código independentes entre threads distintas (modelo MIND) 
   // cada bloco section é atribuído a uma thread. Possui barreira implícita no ence-
   // rramento. //
 
