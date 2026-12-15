@@ -8,7 +8,7 @@ int main(void){
 
   #pragma omp parallel shared(config)
   {
-    // 1- Exemplo com SINGLE (primeira thread que chegar)
+    // 1- Exemplo com SINGLE (primeira thread que chegar)  
     #pragma omp single
     {
       printf("{SINGLE} Thread %d inicializando recurso unico...\n", omp_get_thread_num());   

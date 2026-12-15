@@ -6,7 +6,7 @@ int main(void) {
     {
         int id = omp_get_thread_num();
         #pragma omp critical
-        printf("Ola da thread %d\n", id);
+        printf("Ola da thread %d\n", id);  
     }
     return 0;
 }
