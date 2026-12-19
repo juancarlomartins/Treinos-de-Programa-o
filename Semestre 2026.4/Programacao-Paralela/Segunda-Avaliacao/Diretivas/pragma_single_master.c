@@ -6,7 +6,7 @@ int main(void){
   int config = 0;
   omp_set_num_threads(3); 
 
-  #pragma omp parallel shared(config)
+  #pragma omp parallel shared(config)   
   {
     // 1- Exemplo com SINGLE (primeira thread que chegar)  
     #pragma omp single
