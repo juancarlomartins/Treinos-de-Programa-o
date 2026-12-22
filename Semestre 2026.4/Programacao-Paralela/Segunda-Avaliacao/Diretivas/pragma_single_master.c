@@ -3,7 +3,7 @@
 #include <omp.h>
 
 int main(void){
-  int config = 0;
+  int config = 0;    
   omp_set_num_threads(3); 
 
   #pragma omp parallel shared(config)   
