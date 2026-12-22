@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <omp.h>
 
-int main(void){
+int main(void){   
   int config = 0;    
   omp_set_num_threads(3); 
 
