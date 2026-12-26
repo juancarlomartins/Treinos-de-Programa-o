@@ -1,5 +1,5 @@
 // Comparação Prática: Single vs Master.
-#include <stdio.h>
+#include <stdio.h>   
 #include <omp.h>
 
 int main(void){   
