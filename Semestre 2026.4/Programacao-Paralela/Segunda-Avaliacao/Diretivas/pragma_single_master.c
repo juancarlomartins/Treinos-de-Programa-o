@@ -1,6 +1,6 @@
 // Comparação Prática: Single vs Master.
 #include <stdio.h>   
-#include <omp.h>
+#include <omp.h>    
 
 int main(void){   
   int config = 0;    
